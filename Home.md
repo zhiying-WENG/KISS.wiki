@@ -24,11 +24,16 @@ Messages importants à mettre en avant :
 - Consulter les offres d'emploi
 - Consulter des informations sur l'entreprise
 - Consulter les informations sur les tarifs (pricing)
+- Créer un compte administrateur: administrateur
 
 ## Cas d'utilisation
+Diagramme UML à produire. Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
 ## Zoning
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
 ## Wireframes
-Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'import quel ordre, définir...
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
 ## Site map
 Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'import quel ordre, définir...
