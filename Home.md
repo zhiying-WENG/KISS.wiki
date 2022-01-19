@@ -15,11 +15,28 @@ Messages importants à mettre en avant :
 ## Public, types d'utilisateur, personae
 - Visiteur/Anonyme/Internaute : identifie les utilisateurs qui ne sont pas authentifiés
 - Comptable : qu'il soit interne ou externe, qu'il soit le chef d'entreprise lui-même
+- Client: c'est celui qui paye, qui s'abonne à la plateforme
+- Administrateur: c'est celui qui administre la plateforme (gérer les comptes utilisateur, modifier les tarifs...)
 
 ## Principales fonctionnalités
+- Créer un compte
+- S'authentifier
+- Consulter les offres d'emploi
+- Consulter des informations sur l'entreprise
+- Consulter les informations sur les tarifs (pricing)
+
 ## Cas d'utilisation
 ## Zoning
 ## Wireframes
-## Site map
-## Charte graphique
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'import quel ordre, définir...
 
+## Site map
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'import quel ordre, définir...
+Représentation graphique de l'ensembles des écrans de l'application avec une indication du parcours de l'utilisateur d'un écran à l'autre.
+Autre représentations du site map ! ficher XML, plan du site.
+
+## Charte graphique
+- Typographie: choix des polices avec leurs variantes (italique, gras +/- gras)
+- Codes couleurs: ne pas choisir trop de couleur, et en rapport avec le public
+- Contraste, accessibilité...
+- Iconographie: icones, images (Creative Commons, libres de droits)
